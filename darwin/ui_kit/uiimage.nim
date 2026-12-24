@@ -27,10 +27,10 @@ proc initWithContentsOfFile*(img: UIImage, path: NSString): UIImage {.objc: "ini
 proc initWithData*(img: UIImage, data: NSData): UIImage {.objc: "initWithData:".}
 proc initWithCGImage*(img: UIImage, cgImage: CGImage): UIImage {.objc: "initWithCGImage:".}
 
-proc size*(img: UIImage): CGSize {.objc: "size".}
-proc scale*(img: UIImage): CGFloat {.objc: "scale".}
+proc size*(img: UIImage): CGSize {.objc.}
+proc scale*(img: UIImage): CGFloat {.objc.}
 proc cgImage*(img: UIImage): CGImage {.objc: "CGImage".}
-proc imageOrientation*(img: UIImage): UIImageOrientation {.objc: "imageOrientation".}
+proc imageOrientation*(img: UIImage): UIImageOrientation {.objc.}
 
 proc drawAtPoint*(img: UIImage, point: CGPoint) {.objc: "drawAtPoint:".}
 proc drawInRect*(img: UIImage, rect: CGRect) {.objc: "drawInRect:".}

@@ -14,14 +14,14 @@ type
     UISceneActivationStateForegroundInactive = 1
     UISceneActivationStateBackground = 2
 
-proc session*(s: UIScene): UISceneSession {.objc: "session".}
-proc delegate*(s: UIScene): NSObject {.objc: "delegate".}
+proc session*(s: UIScene): UISceneSession {.objc.}
+proc delegate*(s: UIScene): NSObject {.objc.}
 proc setDelegate*(s: UIScene, d: NSObject) {.objc: "setDelegate:".}
-proc activationState*(s: UIScene): UISceneActivationState {.objc: "activationState".}
-proc title*(s: UIScene): NSString {.objc: "title".}
+proc activationState*(s: UIScene): UISceneActivationState {.objc.}
+proc title*(s: UIScene): NSString {.objc.}
 proc setTitle*(s: UIScene, t: NSString) {.objc: "setTitle:".}
 
-proc minimumSize*(r: UISceneSizeRestrictions): CGSize {.objc: "minimumSize".}
-proc maximumSize*(r: UISceneSizeRestrictions): CGSize {.objc: "maximumSize".}
+proc minimumSize*(r: UISceneSizeRestrictions): CGSize {.objc.}
+proc maximumSize*(r: UISceneSizeRestrictions): CGSize {.objc.}
 proc setMinimumSize*(r: UISceneSizeRestrictions, s: CGSize) {.objc: "setMinimumSize:".}
 proc setMaximumSize*(r: UISceneSizeRestrictions, s: CGSize) {.objc: "setMaximumSize:".}

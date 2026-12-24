@@ -21,18 +21,18 @@ proc actionWithTitle*(cls: typedesc[UIAlertAction], title: NSString, style: UIAl
   result = cls.actionWithTitle(title, style, b)
   b.release()
 
-proc title*(a: UIAlertAction): NSString {.objc: "title".}
-proc style*(a: UIAlertAction): UIAlertActionStyle {.objc: "style".}
-proc isEnabled*(a: UIAlertAction): BOOL {.objc: "isEnabled".}
+proc title*(a: UIAlertAction): NSString {.objc.}
+proc style*(a: UIAlertAction): UIAlertActionStyle {.objc.}
+proc isEnabled*(a: UIAlertAction): BOOL {.objc.}
 proc setEnabled*(a: UIAlertAction, enabled: BOOL) {.objc: "setEnabled:".}
 
 proc alertControllerWithTitle*(cls: typedesc[UIAlertController], title: NSString, message: NSString, preferredStyle: UIAlertControllerStyle): UIAlertController {.objc: "alertControllerWithTitle:message:preferredStyle:".}
-proc message*(c: UIAlertController): NSString {.objc: "message".}
+proc message*(c: UIAlertController): NSString {.objc.}
 proc setMessage*(c: UIAlertController, message: NSString) {.objc: "setMessage:".}
-proc preferredStyle*(c: UIAlertController): UIAlertControllerStyle {.objc: "preferredStyle".}
+proc preferredStyle*(c: UIAlertController): UIAlertControllerStyle {.objc.}
 proc addAction*(c: UIAlertController, action: UIAlertAction) {.objc: "addAction:".}
-proc actions*(c: UIAlertController): NSArray[UIAlertAction] {.objc: "actions".}
-proc preferredAction*(c: UIAlertController): UIAlertAction {.objc: "preferredAction".}
+proc actions*(c: UIAlertController): NSArray[UIAlertAction] {.objc.}
+proc preferredAction*(c: UIAlertController): UIAlertAction {.objc.}
 proc setPreferredAction*(c: UIAlertController, action: UIAlertAction) {.objc: "setPreferredAction:".}
 
 proc addTextFieldWithConfigurationHandler*(c: UIAlertController, handler: Block[proc(tf: UITextField)]) {.objc: "addTextFieldWithConfigurationHandler:".}
@@ -41,4 +41,4 @@ proc addTextFieldWithConfigurationHandler*(c: UIAlertController, handler: proc(t
   c.addTextFieldWithConfigurationHandler(b)
   b.release()
 
-proc textFields*(c: UIAlertController): NSArray[UITextField] {.objc: "textFields".}
+proc textFields*(c: UIAlertController): NSArray[UITextField] {.objc.}

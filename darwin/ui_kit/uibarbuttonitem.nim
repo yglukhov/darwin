@@ -42,15 +42,15 @@ proc initWithTitle*(item: UIBarButtonItem, title: NSString, style: UIBarButtonIt
 proc initWithImage*(item: UIBarButtonItem, image: UIImage, style: UIBarButtonItemStyle, target: NSObject, action: SEL): UIBarButtonItem {.objc: "initWithImage:style:target:action:".}
 proc initWithBarButtonSystemItem*(item: UIBarButtonItem, systemItem: UIBarButtonSystemItem, target: NSObject, action: SEL): UIBarButtonItem {.objc: "initWithBarButtonSystemItem:target:action:".}
 
-proc title*(item: UIBarButtonItem): NSString {.objc: "title".}
+proc title*(item: UIBarButtonItem): NSString {.objc.}
 proc setTitle*(item: UIBarButtonItem, title: NSString) {.objc: "setTitle:".}
-proc image*(item: UIBarButtonItem): UIImage {.objc: "image".}
+proc image*(item: UIBarButtonItem): UIImage {.objc.}
 proc setImage*(item: UIBarButtonItem, image: UIImage) {.objc: "setImage:".}
-proc style*(item: UIBarButtonItem): UIBarButtonItemStyle {.objc: "style".}
+proc style*(item: UIBarButtonItem): UIBarButtonItemStyle {.objc.}
 proc setStyle*(item: UIBarButtonItem, style: UIBarButtonItemStyle) {.objc: "setStyle:".}
-proc isEnabled*(item: UIBarButtonItem): BOOL {.objc: "isEnabled".}
+proc isEnabled*(item: UIBarButtonItem): BOOL {.objc.}
 proc setEnabled*(item: UIBarButtonItem, enabled: BOOL) {.objc: "setEnabled:".}
-proc tintColor*(item: UIBarButtonItem): UIColor {.objc: "tintColor".}
+proc tintColor*(item: UIBarButtonItem): UIColor {.objc.}
 proc setTintColor*(item: UIBarButtonItem, color: UIColor) {.objc: "setTintColor:".}
-proc tag*(item: UIBarButtonItem): NSInteger {.objc: "tag".}
+proc tag*(item: UIBarButtonItem): NSInteger {.objc.}
 proc setTag*(item: UIBarButtonItem, tag: NSInteger) {.objc: "setTag:".}

@@ -23,9 +23,9 @@ proc monospacedSystemFontOfSize*(f: typedesc[UIFont], size: CGFloat, weight: CGF
 proc fontWithName*(f: typedesc[UIFont], name: NSString, size: CGFloat): UIFont {.objc: "fontWithName:size:".}
 proc preferredFontForTextStyle*(f: typedesc[UIFont], style: NSString): UIFont {.objc: "preferredFontForTextStyle:".}
 
-proc pointSize*(f: UIFont): CGFloat {.objc: "pointSize".}
-proc fontName*(f: UIFont): NSString {.objc: "fontName".}
-proc familyName*(f: UIFont): NSString {.objc: "familyName".}
-proc lineHeight*(f: UIFont): CGFloat {.objc: "lineHeight".}
-proc ascender*(f: UIFont): CGFloat {.objc: "ascender".}
-proc descender*(f: UIFont): CGFloat {.objc: "descender".}
+proc pointSize*(f: UIFont): CGFloat {.objc.}
+proc fontName*(f: UIFont): NSString {.objc.}
+proc familyName*(f: UIFont): NSString {.objc.}
+proc lineHeight*(f: UIFont): CGFloat {.objc.}
+proc ascender*(f: UIFont): CGFloat {.objc.}
+proc descender*(f: UIFont): CGFloat {.objc.}

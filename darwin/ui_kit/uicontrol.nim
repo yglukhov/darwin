@@ -60,22 +60,22 @@ proc `or`*(a, b: UIControlState): UIControlState {.inline.} =
 
 proc initWithFrame*(c: UIControl, frame: CGRect): UIControl {.objc: "initWithFrame:".}
 
-proc isEnabled*(c: UIControl): BOOL {.objc: "isEnabled".}
+proc isEnabled*(c: UIControl): BOOL {.objc.}
 proc setEnabled*(c: UIControl, enabled: BOOL) {.objc: "setEnabled:".}
-proc isSelected*(c: UIControl): BOOL {.objc: "isSelected".}
+proc isSelected*(c: UIControl): BOOL {.objc.}
 proc setSelected*(c: UIControl, selected: BOOL) {.objc: "setSelected:".}
-proc isHighlighted*(c: UIControl): BOOL {.objc: "isHighlighted".}
+proc isHighlighted*(c: UIControl): BOOL {.objc.}
 proc setHighlighted*(c: UIControl, highlighted: BOOL) {.objc: "setHighlighted:".}
-proc contentVerticalAlignment*(c: UIControl): UIControlContentVerticalAlignment {.objc: "contentVerticalAlignment".}
+proc contentVerticalAlignment*(c: UIControl): UIControlContentVerticalAlignment {.objc.}
 proc setContentVerticalAlignment*(c: UIControl, a: UIControlContentVerticalAlignment) {.objc: "setContentVerticalAlignment:".}
-proc contentHorizontalAlignment*(c: UIControl): UIControlContentHorizontalAlignment {.objc: "contentHorizontalAlignment".}
+proc contentHorizontalAlignment*(c: UIControl): UIControlContentHorizontalAlignment {.objc.}
 proc setContentHorizontalAlignment*(c: UIControl, a: UIControlContentHorizontalAlignment) {.objc: "setContentHorizontalAlignment:".}
-proc state*(c: UIControl): UIControlState {.objc: "state".}
-proc isTracking*(c: UIControl): BOOL {.objc: "isTracking".}
-proc isTouchInside*(c: UIControl): BOOL {.objc: "isTouchInside".}
+proc state*(c: UIControl): UIControlState {.objc.}
+proc isTracking*(c: UIControl): BOOL {.objc.}
+proc isTouchInside*(c: UIControl): BOOL {.objc.}
 
 proc addTarget*(c: UIControl, target: NSObject, action: SEL, controlEvents: UIControlEvents) {.objc: "addTarget:action:forControlEvents:".}
 proc removeTarget*(c: UIControl, target: NSObject, action: SEL, controlEvents: UIControlEvents) {.objc: "removeTarget:action:forControlEvents:".}
 proc sendActionsForControlEvents*(c: UIControl, controlEvents: UIControlEvents) {.objc: "sendActionsForControlEvents:".}
 proc actionsForTarget*(c: UIControl, target: NSObject, controlEvent: UIControlEvents): NSArray[NSString] {.objc: "actionsForTarget:forControlEvent:".}
-proc allControlEvents*(c: UIControl): UIControlEvents {.objc: "allControlEvents".}
+proc allControlEvents*(c: UIControl): UIControlEvents {.objc.}

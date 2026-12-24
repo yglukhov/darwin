@@ -26,32 +26,32 @@ proc initWithTabBarSystemItem*(item: UITabBarItem, systemItem: UITabBarSystemIte
 proc initWithTitle*(item: UITabBarItem, title: NSString, image: UIImage, tag: NSInteger): UITabBarItem {.objc: "initWithTitle:image:tag:".}
 proc initWithTitle*(item: UITabBarItem, title: NSString, image: UIImage, selectedImage: UIImage): UITabBarItem {.objc: "initWithTitle:image:selectedImage:".}
 
-proc title*(item: UITabBarItem): NSString {.objc: "title".}
+proc title*(item: UITabBarItem): NSString {.objc.}
 proc setTitle*(item: UITabBarItem, title: NSString) {.objc: "setTitle:".}
-proc image*(item: UITabBarItem): UIImage {.objc: "image".}
+proc image*(item: UITabBarItem): UIImage {.objc.}
 proc setImage*(item: UITabBarItem, image: UIImage) {.objc: "setImage:".}
-proc selectedImage*(item: UITabBarItem): UIImage {.objc: "selectedImage".}
+proc selectedImage*(item: UITabBarItem): UIImage {.objc.}
 proc setSelectedImage*(item: UITabBarItem, image: UIImage) {.objc: "setSelectedImage:".}
-proc badgeValue*(item: UITabBarItem): NSString {.objc: "badgeValue".}
+proc badgeValue*(item: UITabBarItem): NSString {.objc.}
 proc setBadgeValue*(item: UITabBarItem, value: NSString) {.objc: "setBadgeValue:".}
-proc tag*(item: UITabBarItem): NSInteger {.objc: "tag".}
+proc tag*(item: UITabBarItem): NSInteger {.objc.}
 proc setTag*(item: UITabBarItem, tag: NSInteger) {.objc: "setTag:".}
-proc isEnabled*(item: UITabBarItem): BOOL {.objc: "isEnabled".}
+proc isEnabled*(item: UITabBarItem): BOOL {.objc.}
 proc setEnabled*(item: UITabBarItem, enabled: BOOL) {.objc: "setEnabled:".}
 
-proc barTintColor*(bar: UITabBar): UIColor {.objc: "barTintColor".}
+proc barTintColor*(bar: UITabBar): UIColor {.objc.}
 proc setBarTintColor*(bar: UITabBar, color: UIColor) {.objc: "setBarTintColor:".}
-proc isTranslucent*(bar: UITabBar): BOOL {.objc: "isTranslucent".}
+proc isTranslucent*(bar: UITabBar): BOOL {.objc.}
 proc setTranslucent*(bar: UITabBar, translucent: BOOL) {.objc: "setTranslucent:".}
-proc items*(bar: UITabBar): NSArray[UITabBarItem] {.objc: "items".}
+proc items*(bar: UITabBar): NSArray[UITabBarItem] {.objc.}
 
-proc viewControllers*(c: UITabBarController): NSArray[UIViewController] {.objc: "viewControllers".}
+proc viewControllers*(c: UITabBarController): NSArray[UIViewController] {.objc.}
 proc setViewControllers*(c: UITabBarController, vcs: NSArray[UIViewController]) {.objc: "setViewControllers:".}
 proc setViewControllersAnimated*(c: UITabBarController, vcs: NSArray[UIViewController], animated: BOOL) {.objc: "setViewControllers:animated:".}
-proc selectedViewController*(c: UITabBarController): UIViewController {.objc: "selectedViewController".}
+proc selectedViewController*(c: UITabBarController): UIViewController {.objc.}
 proc setSelectedViewController*(c: UITabBarController, vc: UIViewController) {.objc: "setSelectedViewController:".}
-proc selectedIndex*(c: UITabBarController): NSUInteger {.objc: "selectedIndex".}
+proc selectedIndex*(c: UITabBarController): NSUInteger {.objc.}
 proc setSelectedIndex*(c: UITabBarController, index: NSUInteger) {.objc: "setSelectedIndex:".}
-proc tabBar*(c: UITabBarController): UITabBar {.objc: "tabBar".}
+proc tabBar*(c: UITabBarController): UITabBar {.objc.}
 
-proc tabBarItem*(vc: UIViewController): UITabBarItem {.objc: "tabBarItem".}
+proc tabBarItem*(vc: UIViewController): UITabBarItem {.objc.}

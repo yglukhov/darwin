@@ -50,37 +50,37 @@ const UIKeyboardTypeAlphabet* = UIKeyboardTypeASCIICapable
 
 proc initWithFrame*(tf: UITextField, frame: CGRect): UITextField {.objc: "initWithFrame:".}
 
-proc text*(tf: UITextField): NSString {.objc: "text".}
+proc text*(tf: UITextField): NSString {.objc.}
 proc setText*(tf: UITextField, t: NSString) {.objc: "setText:".}
-proc attributedText*(tf: UITextField): NSAttributedString {.objc: "attributedText".}
+proc attributedText*(tf: UITextField): NSAttributedString {.objc.}
 proc setAttributedText*(tf: UITextField, t: NSAttributedString) {.objc: "setAttributedText:".}
-proc placeholder*(tf: UITextField): NSString {.objc: "placeholder".}
+proc placeholder*(tf: UITextField): NSString {.objc.}
 proc setPlaceholder*(tf: UITextField, p: NSString) {.objc: "setPlaceholder:".}
-proc font*(tf: UITextField): UIFont {.objc: "font".}
+proc font*(tf: UITextField): UIFont {.objc.}
 proc setFont*(tf: UITextField, f: UIFont) {.objc: "setFont:".}
-proc textColor*(tf: UITextField): UIColor {.objc: "textColor".}
+proc textColor*(tf: UITextField): UIColor {.objc.}
 proc setTextColor*(tf: UITextField, c: UIColor) {.objc: "setTextColor:".}
-proc textAlignment*(tf: UITextField): NSTextAlignment {.objc: "textAlignment".}
+proc textAlignment*(tf: UITextField): NSTextAlignment {.objc.}
 proc setTextAlignment*(tf: UITextField, a: NSTextAlignment) {.objc: "setTextAlignment:".}
-proc borderStyle*(tf: UITextField): UITextBorderStyle {.objc: "borderStyle".}
+proc borderStyle*(tf: UITextField): UITextBorderStyle {.objc.}
 proc setBorderStyle*(tf: UITextField, b: UITextBorderStyle) {.objc: "setBorderStyle:".}
-proc background*(tf: UITextField): UIImage {.objc: "background".}
+proc background*(tf: UITextField): UIImage {.objc.}
 proc setBackground*(tf: UITextField, img: UIImage) {.objc: "setBackground:".}
-proc disabledBackground*(tf: UITextField): UIImage {.objc: "disabledBackground".}
+proc disabledBackground*(tf: UITextField): UIImage {.objc.}
 proc setDisabledBackground*(tf: UITextField, img: UIImage) {.objc: "setDisabledBackground:".}
-proc delegate*(tf: UITextField): NSObject {.objc: "delegate".}
+proc delegate*(tf: UITextField): NSObject {.objc.}
 proc setDelegate*(tf: UITextField, d: NSObject) {.objc: "setDelegate:".}
-proc clearButtonMode*(tf: UITextField): UITextFieldViewMode {.objc: "clearButtonMode".}
+proc clearButtonMode*(tf: UITextField): UITextFieldViewMode {.objc.}
 proc setClearButtonMode*(tf: UITextField, m: UITextFieldViewMode) {.objc: "setClearButtonMode:".}
-proc leftViewMode*(tf: UITextField): UITextFieldViewMode {.objc: "leftViewMode".}
+proc leftViewMode*(tf: UITextField): UITextFieldViewMode {.objc.}
 proc setLeftViewMode*(tf: UITextField, m: UITextFieldViewMode) {.objc: "setLeftViewMode:".}
-proc rightViewMode*(tf: UITextField): UITextFieldViewMode {.objc: "rightViewMode".}
+proc rightViewMode*(tf: UITextField): UITextFieldViewMode {.objc.}
 proc setRightViewMode*(tf: UITextField, m: UITextFieldViewMode) {.objc: "setRightViewMode:".}
-proc keyboardType*(tf: UITextField): UIKeyboardType {.objc: "keyboardType".}
+proc keyboardType*(tf: UITextField): UIKeyboardType {.objc.}
 proc setKeyboardType*(tf: UITextField, t: UIKeyboardType) {.objc: "setKeyboardType:".}
-proc returnKeyType*(tf: UITextField): UIReturnKeyType {.objc: "returnKeyType".}
+proc returnKeyType*(tf: UITextField): UIReturnKeyType {.objc.}
 proc setReturnKeyType*(tf: UITextField, t: UIReturnKeyType) {.objc: "setReturnKeyType:".}
-proc isSecureTextEntry*(tf: UITextField): BOOL {.objc: "isSecureTextEntry".}
+proc isSecureTextEntry*(tf: UITextField): BOOL {.objc.}
 proc setSecureTextEntry*(tf: UITextField, b: BOOL) {.objc: "setSecureTextEntry:".}
 
-proc selectAll*(tf: UITextField) {.objc: "selectAll".}
+proc selectAll*(tf: UITextField) {.objc.}

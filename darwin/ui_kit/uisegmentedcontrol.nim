@@ -8,20 +8,20 @@ type UISegmentedControl* = ptr object of UIControl
 proc initWithFrame*(s: UISegmentedControl, frame: CGRect): UISegmentedControl {.objc: "initWithFrame:".}
 proc initWithItems*(s: UISegmentedControl, items: NSArray[NSString]): UISegmentedControl {.objc: "initWithItems:".}
 
-proc numberOfSegments*(s: UISegmentedControl): NSUInteger {.objc: "numberOfSegments".}
+proc numberOfSegments*(s: UISegmentedControl): NSUInteger {.objc.}
 proc insertSegmentWithTitle*(s: UISegmentedControl, title: NSString, index: NSUInteger, animated: BOOL) {.objc: "insertSegmentWithTitle:atIndex:animated:".}
 proc insertSegmentWithImage*(s: UISegmentedControl, image: UIImage, index: NSUInteger, animated: BOOL) {.objc: "insertSegmentWithImage:atIndex:animated:".}
 proc removeSegmentAtIndex*(s: UISegmentedControl, index: NSUInteger, animated: BOOL) {.objc: "removeSegmentAtIndex:animated:".}
-proc removeAllSegments*(s: UISegmentedControl) {.objc: "removeAllSegments".}
+proc removeAllSegments*(s: UISegmentedControl) {.objc.}
 proc setTitle*(s: UISegmentedControl, title: NSString, index: NSUInteger) {.objc: "setTitle:forSegmentAtIndex:".}
 proc titleForSegmentAtIndex*(s: UISegmentedControl, index: NSUInteger): NSString {.objc: "titleForSegmentAtIndex:".}
-proc selectedSegmentIndex*(s: UISegmentedControl): NSInteger {.objc: "selectedSegmentIndex".}
+proc selectedSegmentIndex*(s: UISegmentedControl): NSInteger {.objc.}
 proc setSelectedSegmentIndex*(s: UISegmentedControl, index: NSInteger) {.objc: "setSelectedSegmentIndex:".}
-proc isMomentary*(s: UISegmentedControl): BOOL {.objc: "isMomentary".}
+proc isMomentary*(s: UISegmentedControl): BOOL {.objc.}
 proc setMomentary*(s: UISegmentedControl, b: BOOL) {.objc: "setMomentary:".}
-proc apportionsSegmentWidthsByContent*(s: UISegmentedControl): BOOL {.objc: "apportionsSegmentWidthsByContent".}
+proc apportionsSegmentWidthsByContent*(s: UISegmentedControl): BOOL {.objc.}
 proc setApportionsSegmentWidthsByContent*(s: UISegmentedControl, b: BOOL) {.objc: "setApportionsSegmentWidthsByContent:".}
 proc isEnabledForSegmentAtIndex*(s: UISegmentedControl, index: NSUInteger): BOOL {.objc: "isEnabledForSegmentAtIndex:".}
 proc setEnabled*(s: UISegmentedControl, enabled: BOOL, index: NSUInteger) {.objc: "setEnabled:forSegmentAtIndex:".}
-proc tintColor*(s: UISegmentedControl): UIColor {.objc: "tintColor".}
+proc tintColor*(s: UISegmentedControl): UIColor {.objc.}
 proc setTintColor*(s: UISegmentedControl, c: UIColor) {.objc: "setTintColor:".}

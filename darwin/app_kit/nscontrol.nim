@@ -7,6 +7,9 @@ import ./nseventmask
 import ../foundation/nsstring
 import ../foundation/nsattributedstring
 import ../foundation/nsgeometry
+import ../foundation/nstexttypes
+
+export nstexttypes
 
 type
   NSControl* = ptr object of NSView
@@ -15,21 +18,6 @@ type
     NSControlSizeRegular
     NSControlSizeSmall
     NSControlSizeMini
-
-  NSLineBreakMode* {.size: sizeof(uint).} = enum
-    NSLineBreakByWordWrapping
-    NSLineBreakByCharWrapping
-    NSLineBreakByClipping
-    NSLineBreakByTruncatingHead
-    NSLineBreakByTruncatingTail
-    NSLineBreakByTruncatingMiddle
-
-  NSTextAlignment* {.size: sizeof(uint).} = enum
-    NSTextAlignmentLeft
-    NSTextAlignmentCenter
-    NSTextAlignmentRight
-    NSTextAlignmentJustified
-    NSTextAlignmentNatural
 
   NSWritingDirection* {.size: sizeof(int).} = enum
     NSWritingDirectionNatural = -1

@@ -23,6 +23,6 @@ proc effectWithStyle*(cls: typedesc[UIBlurEffect], style: UIBlurEffectStyle): UI
 
 proc initWithEffect*(v: UIVisualEffectView, effect: UIBlurEffect): UIVisualEffectView {.objc: "initWithEffect:".}
 proc initWithFrame*(v: UIVisualEffectView, frame: CGRect): UIVisualEffectView {.objc: "initWithFrame:".}
-proc effect*(v: UIVisualEffectView): UIBlurEffect {.objc: "effect".}
+proc effect*(v: UIVisualEffectView): UIBlurEffect {.objc.}
 proc setEffect*(v: UIVisualEffectView, effect: UIBlurEffect) {.objc: "setEffect:".}
-proc contentView*(v: UIVisualEffectView): UIView {.objc: "contentView".}
+proc contentView*(v: UIVisualEffectView): UIView {.objc.}

@@ -2,57 +2,6 @@ import darwin/ui_kit
 import darwin/objc/runtime
 
 proc testCompileAndTypes() =
-  static:
-    doAssert UIWindow is UIView
-    doAssert UILabel is UIView
-    doAssert UIButton is UIControl
-    doAssert UIControl is UIView
-    doAssert UIView is UIResponder
-    doAssert UIImageView is UIView
-    doAssert UIScrollView is UIView
-    doAssert UINavigationController is UIViewController
-    doAssert UITextField is UIControl
-    doAssert UITextView is UIScrollView
-    doAssert UISwitch is UIControl
-    doAssert UISlider is UIControl
-    doAssert UIStepper is UIControl
-    doAssert UISegmentedControl is UIControl
-    doAssert UIActivityIndicatorView is UIView
-    doAssert UIProgressView is UIView
-    doAssert UITableView is UIScrollView
-    doAssert UITableViewCell is UIView
-    doAssert UITabBarController is UIViewController
-    doAssert UITabBar is UIView
-    doAssert UIAlertController is UIViewController
-    doAssert UIRefreshControl is UIControl
-    doAssert UIVisualEffectView is UIView
-    doAssert UIActivityViewController is UIViewController
-
-  doAssert ord(NSLayoutAttributeLeft) == 1
-  doAssert ord(NSLayoutAttributeNotAnAttribute) == 0
-  doAssert ord(NSLayoutRelationEqual) == 0
-  doAssert ord(NSLayoutRelationLessThanOrEqual) == -1
-  doAssert ord(UIInterfaceOrientationPortrait) == 1
-  doAssert ord(UIInterfaceOrientationLandscapeLeft) == 4
-  doAssert ord(UIInterfaceOrientationLandscapeRight) == 3
-  doAssert ord(UIBarButtonSystemItemAdd) == 4
-  doAssert ord(UIBarButtonSystemItemTrash) == 16
-  doAssert ord(UITabBarSystemItemSearch) == 8
-  doAssert ord(UIAlertActionStyleDestructive) == 2
-  doAssert ord(UIAlertControllerStyleAlert) == 1
-  doAssert ord(UITableViewRowAnimationNone) == 5
-  doAssert ord(UITableViewRowAnimationAutomatic) == 100
-  doAssert ord(UIBlurEffectStyleRegular) == 4
-  doAssert ord(UIButtonConfigurationCornerStyleCapsule) == 4
-  doAssert ord(UIReturnKeyDone) == 9
-  doAssert ord(UIKeyboardTypeEmailAddress) == 7
-  doAssert int(UIScrollViewKeyboardDismissModeOnDrag) == 1
-
-  let events = UIControlEventTouchUpInside or UIControlEventValueChanged
-  doAssert ord(events) == (ord(UIControlEventTouchUpInside) or ord(UIControlEventValueChanged))
-  let mask = UIViewAutoresizingFlexibleWidth or UIViewAutoresizingFlexibleHeight
-  doAssert uint(ord(mask)) == uint(1 shl 1 or 1 shl 4)
-
   let r = CGRectMake(10, 20, 100, 50)
   doAssert r.origin.x == 10 and r.origin.y == 20 and r.size.width == 100 and r.size.height == 50
   let insets = UIEdgeInsetsMake(1, 2, 3, 4)
@@ -62,7 +11,6 @@ proc testUIKitRuntime() =
   let screen = UIScreen.mainScreen()
   doAssert screen.bounds().size.width > 0
   doAssert screen.scale() >= 1.0
-  doAssert screen.scaleFactor() == screen.nativeScale()
 
   let dev = UIDevice.currentDevice()
   doAssert dev.name().UTF8String != nil

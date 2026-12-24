@@ -9,40 +9,40 @@ proc colorWithHue*(c: typedesc[UIColor], hue, saturation, brightness, alpha: CGF
 proc initWithRed*(c: UIColor, red, green, blue, alpha: CGFloat): UIColor {.objc: "initWithRed:green:blue:alpha:".}
 proc initWithWhite*(c: UIColor, white, alpha: CGFloat): UIColor {.objc: "initWithWhite:alpha:".}
 
-proc blackColor*(c: typedesc[UIColor]): UIColor {.objc: "blackColor".}
-proc whiteColor*(c: typedesc[UIColor]): UIColor {.objc: "whiteColor".}
-proc grayColor*(c: typedesc[UIColor]): UIColor {.objc: "grayColor".}
-proc redColor*(c: typedesc[UIColor]): UIColor {.objc: "redColor".}
-proc greenColor*(c: typedesc[UIColor]): UIColor {.objc: "greenColor".}
-proc blueColor*(c: typedesc[UIColor]): UIColor {.objc: "blueColor".}
-proc cyanColor*(c: typedesc[UIColor]): UIColor {.objc: "cyanColor".}
-proc yellowColor*(c: typedesc[UIColor]): UIColor {.objc: "yellowColor".}
-proc magentaColor*(c: typedesc[UIColor]): UIColor {.objc: "magentaColor".}
-proc orangeColor*(c: typedesc[UIColor]): UIColor {.objc: "orangeColor".}
-proc purpleColor*(c: typedesc[UIColor]): UIColor {.objc: "purpleColor".}
-proc brownColor*(c: typedesc[UIColor]): UIColor {.objc: "brownColor".}
-proc clearColor*(c: typedesc[UIColor]): UIColor {.objc: "clearColor".}
+proc blackColor*(c: typedesc[UIColor]): UIColor {.objc.}
+proc whiteColor*(c: typedesc[UIColor]): UIColor {.objc.}
+proc grayColor*(c: typedesc[UIColor]): UIColor {.objc.}
+proc redColor*(c: typedesc[UIColor]): UIColor {.objc.}
+proc greenColor*(c: typedesc[UIColor]): UIColor {.objc.}
+proc blueColor*(c: typedesc[UIColor]): UIColor {.objc.}
+proc cyanColor*(c: typedesc[UIColor]): UIColor {.objc.}
+proc yellowColor*(c: typedesc[UIColor]): UIColor {.objc.}
+proc magentaColor*(c: typedesc[UIColor]): UIColor {.objc.}
+proc orangeColor*(c: typedesc[UIColor]): UIColor {.objc.}
+proc purpleColor*(c: typedesc[UIColor]): UIColor {.objc.}
+proc brownColor*(c: typedesc[UIColor]): UIColor {.objc.}
+proc clearColor*(c: typedesc[UIColor]): UIColor {.objc.}
 
-proc labelColor*(c: typedesc[UIColor]): UIColor {.objc: "labelColor".}
-proc secondaryLabelColor*(c: typedesc[UIColor]): UIColor {.objc: "secondaryLabelColor".}
-proc systemBackgroundColor*(c: typedesc[UIColor]): UIColor {.objc: "systemBackgroundColor".}
-proc secondarySystemBackgroundColor*(c: typedesc[UIColor]): UIColor {.objc: "secondarySystemBackgroundColor".}
-proc tertiarySystemBackgroundColor*(c: typedesc[UIColor]): UIColor {.objc: "tertiarySystemBackgroundColor".}
-proc systemGroupedBackgroundColor*(c: typedesc[UIColor]): UIColor {.objc: "systemGroupedBackgroundColor".}
-proc separatorColor*(c: typedesc[UIColor]): UIColor {.objc: "separatorColor".}
-proc linkColor*(c: typedesc[UIColor]): UIColor {.objc: "linkColor".}
-proc systemBlueColor*(c: typedesc[UIColor]): UIColor {.objc: "systemBlueColor".}
-proc systemGreenColor*(c: typedesc[UIColor]): UIColor {.objc: "systemGreenColor".}
-proc systemRedColor*(c: typedesc[UIColor]): UIColor {.objc: "systemRedColor".}
-proc systemOrangeColor*(c: typedesc[UIColor]): UIColor {.objc: "systemOrangeColor".}
-proc systemPurpleColor*(c: typedesc[UIColor]): UIColor {.objc: "systemPurpleColor".}
-proc systemGrayColor*(c: typedesc[UIColor]): UIColor {.objc: "systemGrayColor".}
-proc systemPinkColor*(c: typedesc[UIColor]): UIColor {.objc: "systemPinkColor".}
-proc systemIndigoColor*(c: typedesc[UIColor]): UIColor {.objc: "systemIndigoColor".}
-proc systemTealColor*(c: typedesc[UIColor]): UIColor {.objc: "systemTealColor".}
-proc systemMintColor*(c: typedesc[UIColor]): UIColor {.objc: "systemMintColor".}
-proc systemCyanColor*(c: typedesc[UIColor]): UIColor {.objc: "systemCyanColor".}
-proc systemBrownColor*(c: typedesc[UIColor]): UIColor {.objc: "systemBrownColor".}
+proc labelColor*(c: typedesc[UIColor]): UIColor {.objc.}
+proc secondaryLabelColor*(c: typedesc[UIColor]): UIColor {.objc.}
+proc systemBackgroundColor*(c: typedesc[UIColor]): UIColor {.objc.}
+proc secondarySystemBackgroundColor*(c: typedesc[UIColor]): UIColor {.objc.}
+proc tertiarySystemBackgroundColor*(c: typedesc[UIColor]): UIColor {.objc.}
+proc systemGroupedBackgroundColor*(c: typedesc[UIColor]): UIColor {.objc.}
+proc separatorColor*(c: typedesc[UIColor]): UIColor {.objc.}
+proc linkColor*(c: typedesc[UIColor]): UIColor {.objc.}
+proc systemBlueColor*(c: typedesc[UIColor]): UIColor {.objc.}
+proc systemGreenColor*(c: typedesc[UIColor]): UIColor {.objc.}
+proc systemRedColor*(c: typedesc[UIColor]): UIColor {.objc.}
+proc systemOrangeColor*(c: typedesc[UIColor]): UIColor {.objc.}
+proc systemPurpleColor*(c: typedesc[UIColor]): UIColor {.objc.}
+proc systemGrayColor*(c: typedesc[UIColor]): UIColor {.objc.}
+proc systemPinkColor*(c: typedesc[UIColor]): UIColor {.objc.}
+proc systemIndigoColor*(c: typedesc[UIColor]): UIColor {.objc.}
+proc systemTealColor*(c: typedesc[UIColor]): UIColor {.objc.}
+proc systemMintColor*(c: typedesc[UIColor]): UIColor {.objc.}
+proc systemCyanColor*(c: typedesc[UIColor]): UIColor {.objc.}
+proc systemBrownColor*(c: typedesc[UIColor]): UIColor {.objc.}
 
 proc getRed*(c: UIColor, red, green, blue, alpha: ptr CGFloat): BOOL {.objc: "getRed:green:blue:alpha:".}
 proc getWhite*(c: UIColor, white, alpha: ptr CGFloat): BOOL {.objc: "getWhite:alpha:".}

@@ -1,5 +1,8 @@
 import ../objc/runtime
 import ../core_graphics/cggeometry
+import ../foundation/nstexttypes
+
+export nstexttypes
 
 when defined(ios):
   {.passL: "-framework UIKit".}
@@ -59,27 +62,10 @@ type
     UIUserInterfaceSizeClassCompact = 1
     UIUserInterfaceSizeClassRegular = 2
 
-  NSTextAlignment* {.size: sizeof(NSInteger).} = enum
-    NSTextAlignmentLeft = 0
-    NSTextAlignmentCenter = 1
-    NSTextAlignmentRight = 2
-    NSTextAlignmentJustified = 3
-    NSTextAlignmentNatural = 4
-
-  NSLineBreakMode* {.size: sizeof(NSUInteger).} = enum
-    NSLineBreakByWordWrapping = 0
-    NSLineBreakByCharWrapping = 1
-    NSLineBreakByClipping = 2
-    NSLineBreakByTruncatingHead = 3
-    NSLineBreakByTruncatingTail = 4
-    NSLineBreakByTruncatingMiddle = 5
-
 const
   UIWindowLevelNormal* = 0.0.CGFloat
   UIWindowLevelAlert* = 1000.0.CGFloat
+  UIEdgeInsetsZero* = UIEdgeInsets(top: 0.0.CGFloat, left: 0.0.CGFloat, bottom: 0.0.CGFloat, right: 0.0.CGFloat)
 
 proc UIEdgeInsetsMake*(top, left, bottom, right: CGFloat): UIEdgeInsets {.inline.} =
   UIEdgeInsets(top: top, left: left, bottom: bottom, right: right)
-
-proc UIEdgeInsetsZero*(): UIEdgeInsets {.inline.} =
-  UIEdgeInsets(top: 0, left: 0, bottom: 0, right: 0)

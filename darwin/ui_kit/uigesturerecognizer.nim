@@ -38,52 +38,52 @@ proc initWithTarget*(g: UIRotationGestureRecognizer, target: NSObject, action: S
 proc initWithTarget*(g: UISwipeGestureRecognizer, target: NSObject, action: SEL): UISwipeGestureRecognizer {.objc: "initWithTarget:action:".}
 proc initWithTarget*(g: UILongPressGestureRecognizer, target: NSObject, action: SEL): UILongPressGestureRecognizer {.objc: "initWithTarget:action:".}
 
-proc state*(g: UIGestureRecognizer): UIGestureRecognizerState {.objc: "state".}
-proc delegate*(g: UIGestureRecognizer): NSObject {.objc: "delegate".}
+proc state*(g: UIGestureRecognizer): UIGestureRecognizerState {.objc.}
+proc delegate*(g: UIGestureRecognizer): NSObject {.objc.}
 proc setDelegate*(g: UIGestureRecognizer, d: NSObject) {.objc: "setDelegate:".}
-proc isEnabled*(g: UIGestureRecognizer): BOOL {.objc: "isEnabled".}
+proc isEnabled*(g: UIGestureRecognizer): BOOL {.objc.}
 proc setEnabled*(g: UIGestureRecognizer, enabled: BOOL) {.objc: "setEnabled:".}
-proc cancelsTouchesInView*(g: UIGestureRecognizer): BOOL {.objc: "cancelsTouchesInView".}
+proc cancelsTouchesInView*(g: UIGestureRecognizer): BOOL {.objc.}
 proc setCancelsTouchesInView*(g: UIGestureRecognizer, v: BOOL) {.objc: "setCancelsTouchesInView:".}
-proc delaysTouchesBegan*(g: UIGestureRecognizer): BOOL {.objc: "delaysTouchesBegan".}
+proc delaysTouchesBegan*(g: UIGestureRecognizer): BOOL {.objc.}
 proc setDelaysTouchesBegan*(g: UIGestureRecognizer, v: BOOL) {.objc: "setDelaysTouchesBegan:".}
-proc delaysTouchesEnded*(g: UIGestureRecognizer): BOOL {.objc: "delaysTouchesEnded".}
+proc delaysTouchesEnded*(g: UIGestureRecognizer): BOOL {.objc.}
 proc setDelaysTouchesEnded*(g: UIGestureRecognizer, v: BOOL) {.objc: "setDelaysTouchesEnded:".}
-proc numberOfTouches*(g: UIGestureRecognizer): NSUInteger {.objc: "numberOfTouches".}
+proc numberOfTouches*(g: UIGestureRecognizer): NSUInteger {.objc.}
 proc locationInView*(g: UIGestureRecognizer, view: NSObject): CGPoint {.objc: "locationInView:".}
 proc requireGestureRecognizerToFail*(g: UIGestureRecognizer, other: UIGestureRecognizer) {.objc: "requireGestureRecognizerToFail:".}
 
-proc numberOfTapsRequired*(g: UITapGestureRecognizer): NSUInteger {.objc: "numberOfTapsRequired".}
+proc numberOfTapsRequired*(g: UITapGestureRecognizer): NSUInteger {.objc.}
 proc setNumberOfTapsRequired*(g: UITapGestureRecognizer, n: NSUInteger) {.objc: "setNumberOfTapsRequired:".}
-proc numberOfTouchesRequired*(g: UITapGestureRecognizer): NSUInteger {.objc: "numberOfTouchesRequired".}
+proc numberOfTouchesRequired*(g: UITapGestureRecognizer): NSUInteger {.objc.}
 proc setNumberOfTouchesRequired*(g: UITapGestureRecognizer, n: NSUInteger) {.objc: "setNumberOfTouchesRequired:".}
 
 proc translationInView*(g: UIPanGestureRecognizer, view: NSObject): CGPoint {.objc: "translationInView:".}
 proc setTranslation*(g: UIPanGestureRecognizer, translation: CGPoint, view: NSObject) {.objc: "setTranslation:inView:".}
 proc velocityInView*(g: UIPanGestureRecognizer, view: NSObject): CGPoint {.objc: "velocityInView:".}
-proc minimumNumberOfTouches*(g: UIPanGestureRecognizer): NSUInteger {.objc: "minimumNumberOfTouches".}
+proc minimumNumberOfTouches*(g: UIPanGestureRecognizer): NSUInteger {.objc.}
 proc setMinimumNumberOfTouches*(g: UIPanGestureRecognizer, n: NSUInteger) {.objc: "setMinimumNumberOfTouches:".}
-proc maximumNumberOfTouches*(g: UIPanGestureRecognizer): NSUInteger {.objc: "maximumNumberOfTouches".}
+proc maximumNumberOfTouches*(g: UIPanGestureRecognizer): NSUInteger {.objc.}
 proc setMaximumNumberOfTouches*(g: UIPanGestureRecognizer, n: NSUInteger) {.objc: "setMaximumNumberOfTouches:".}
 
-proc scale*(g: UIPinchGestureRecognizer): CGFloat {.objc: "scale".}
+proc scale*(g: UIPinchGestureRecognizer): CGFloat {.objc.}
 proc setScale*(g: UIPinchGestureRecognizer, s: CGFloat) {.objc: "setScale:".}
-proc velocity*(g: UIPinchGestureRecognizer): CGFloat {.objc: "velocity".}
+proc velocity*(g: UIPinchGestureRecognizer): CGFloat {.objc.}
 
-proc rotation*(g: UIRotationGestureRecognizer): CGFloat {.objc: "rotation".}
+proc rotation*(g: UIRotationGestureRecognizer): CGFloat {.objc.}
 proc setRotation*(g: UIRotationGestureRecognizer, r: CGFloat) {.objc: "setRotation:".}
-proc velocity*(g: UIRotationGestureRecognizer): CGFloat {.objc: "velocity".}
+proc velocity*(g: UIRotationGestureRecognizer): CGFloat {.objc.}
 
-proc direction*(g: UISwipeGestureRecognizer): UISwipeGestureRecognizerDirection {.objc: "direction".}
+proc direction*(g: UISwipeGestureRecognizer): UISwipeGestureRecognizerDirection {.objc.}
 proc setDirection*(g: UISwipeGestureRecognizer, d: UISwipeGestureRecognizerDirection) {.objc: "setDirection:".}
-proc numberOfTouchesRequired*(g: UISwipeGestureRecognizer): NSUInteger {.objc: "numberOfTouchesRequired".}
+proc numberOfTouchesRequired*(g: UISwipeGestureRecognizer): NSUInteger {.objc.}
 proc setNumberOfTouchesRequired*(g: UISwipeGestureRecognizer, n: NSUInteger) {.objc: "setNumberOfTouchesRequired:".}
 
-proc minimumPressDuration*(g: UILongPressGestureRecognizer): NSTimeInterval {.objc: "minimumPressDuration".}
+proc minimumPressDuration*(g: UILongPressGestureRecognizer): NSTimeInterval {.objc.}
 proc setMinimumPressDuration*(g: UILongPressGestureRecognizer, d: NSTimeInterval) {.objc: "setMinimumPressDuration:".}
-proc numberOfTapsRequired*(g: UILongPressGestureRecognizer): NSUInteger {.objc: "numberOfTapsRequired".}
+proc numberOfTapsRequired*(g: UILongPressGestureRecognizer): NSUInteger {.objc.}
 proc setNumberOfTapsRequired*(g: UILongPressGestureRecognizer, n: NSUInteger) {.objc: "setNumberOfTapsRequired:".}
-proc numberOfTouchesRequired*(g: UILongPressGestureRecognizer): NSUInteger {.objc: "numberOfTouchesRequired".}
+proc numberOfTouchesRequired*(g: UILongPressGestureRecognizer): NSUInteger {.objc.}
 proc setNumberOfTouchesRequired*(g: UILongPressGestureRecognizer, n: NSUInteger) {.objc: "setNumberOfTouchesRequired:".}
-proc allowableMovement*(g: UILongPressGestureRecognizer): CGFloat {.objc: "allowableMovement".}
+proc allowableMovement*(g: UILongPressGestureRecognizer): CGFloat {.objc.}
 proc setAllowableMovement*(g: UILongPressGestureRecognizer, d: CGFloat) {.objc: "setAllowableMovement:".}

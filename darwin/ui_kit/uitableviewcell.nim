@@ -38,21 +38,21 @@ type
 proc initWithStyle*(c: UITableViewCell, style: UITableViewCellStyle, reuseIdentifier: NSString): UITableViewCell {.objc: "initWithStyle:reuseIdentifier:".}
 proc initWithFrameReuseIdentifier*(c: UITableViewCell, frame: CGRect, reuseIdentifier: NSString): UITableViewCell {.objc: "initWithFrame:reuseIdentifier:".}
 
-proc contentView*(c: UITableViewCell): UIView {.objc: "contentView".}
-proc textLabel*(c: UITableViewCell): UILabel {.objc: "textLabel".}
-proc detailTextLabel*(c: UITableViewCell): UILabel {.objc: "detailTextLabel".}
-proc imageView*(c: UITableViewCell): UIImageView {.objc: "imageView".}
-proc reuseIdentifier*(c: UITableViewCell): NSString {.objc: "reuseIdentifier".}
-proc accessoryType*(c: UITableViewCell): UITableViewCellAccessoryType {.objc: "accessoryType".}
+proc contentView*(c: UITableViewCell): UIView {.objc.}
+proc textLabel*(c: UITableViewCell): UILabel {.objc.}
+proc detailTextLabel*(c: UITableViewCell): UILabel {.objc.}
+proc imageView*(c: UITableViewCell): UIImageView {.objc.}
+proc reuseIdentifier*(c: UITableViewCell): NSString {.objc.}
+proc accessoryType*(c: UITableViewCell): UITableViewCellAccessoryType {.objc.}
 proc setAccessoryType*(c: UITableViewCell, t: UITableViewCellAccessoryType) {.objc: "setAccessoryType:".}
-proc accessoryView*(c: UITableViewCell): UIView {.objc: "accessoryView".}
+proc accessoryView*(c: UITableViewCell): UIView {.objc.}
 proc setAccessoryView*(c: UITableViewCell, v: UIView) {.objc: "setAccessoryView:".}
-proc selectionStyle*(c: UITableViewCell): UITableViewCellSelectionStyle {.objc: "selectionStyle".}
+proc selectionStyle*(c: UITableViewCell): UITableViewCellSelectionStyle {.objc.}
 proc setSelectionStyle*(c: UITableViewCell, s: UITableViewCellSelectionStyle) {.objc: "setSelectionStyle:".}
-proc isSelected*(c: UITableViewCell): BOOL {.objc: "isSelected".}
+proc isSelected*(c: UITableViewCell): BOOL {.objc.}
 proc setSelected*(c: UITableViewCell, selected: BOOL) {.objc: "setSelected:".}
-proc isHighlighted*(c: UITableViewCell): BOOL {.objc: "isHighlighted".}
+proc isHighlighted*(c: UITableViewCell): BOOL {.objc.}
 proc setHighlighted*(c: UITableViewCell, highlighted: BOOL) {.objc: "setHighlighted:".}
-proc isEditing*(c: UITableViewCell): BOOL {.objc: "isEditing".}
+proc isEditing*(c: UITableViewCell): BOOL {.objc.}
 proc setEditing*(c: UITableViewCell, editing: BOOL) {.objc: "setEditing:".}
 proc setEditingAnimated*(c: UITableViewCell, editing: BOOL, animated: BOOL) {.objc: "setEditing:animated:".}

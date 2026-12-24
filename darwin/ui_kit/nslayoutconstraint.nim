@@ -58,17 +58,17 @@ proc constraintWithItem*(
 proc activateConstraints*(cls: typedesc[NSLayoutConstraint], constraints: NSArray[NSLayoutConstraint]) {.objc: "activateConstraints:".}
 proc deactivateConstraints*(cls: typedesc[NSLayoutConstraint], constraints: NSArray[NSLayoutConstraint]) {.objc: "deactivateConstraints:".}
 
-proc firstItem*(c: NSLayoutConstraint): NSObject {.objc: "firstItem".}
-proc secondItem*(c: NSLayoutConstraint): NSObject {.objc: "secondItem".}
-proc firstAttribute*(c: NSLayoutConstraint): NSLayoutAttribute {.objc: "firstAttribute".}
-proc secondAttribute*(c: NSLayoutConstraint): NSLayoutAttribute {.objc: "secondAttribute".}
-proc relation*(c: NSLayoutConstraint): NSLayoutRelation {.objc: "relation".}
-proc multiplier*(c: NSLayoutConstraint): CGFloat {.objc: "multiplier".}
-proc constant*(c: NSLayoutConstraint): CGFloat {.objc: "constant".}
+proc firstItem*(c: NSLayoutConstraint): NSObject {.objc.}
+proc secondItem*(c: NSLayoutConstraint): NSObject {.objc.}
+proc firstAttribute*(c: NSLayoutConstraint): NSLayoutAttribute {.objc.}
+proc secondAttribute*(c: NSLayoutConstraint): NSLayoutAttribute {.objc.}
+proc relation*(c: NSLayoutConstraint): NSLayoutRelation {.objc.}
+proc multiplier*(c: NSLayoutConstraint): CGFloat {.objc.}
+proc constant*(c: NSLayoutConstraint): CGFloat {.objc.}
 proc setConstant*(c: NSLayoutConstraint, v: CGFloat) {.objc: "setConstant:".}
-proc priority*(c: NSLayoutConstraint): UILayoutPriority {.objc: "priority".}
+proc priority*(c: NSLayoutConstraint): UILayoutPriority {.objc.}
 proc setPriority*(c: NSLayoutConstraint, p: UILayoutPriority) {.objc: "setPriority:".}
-proc isActive*(c: NSLayoutConstraint): BOOL {.objc: "isActive".}
+proc isActive*(c: NSLayoutConstraint): BOOL {.objc.}
 proc setActive*(c: NSLayoutConstraint, active: BOOL) {.objc: "setActive:".}
 
 proc constraintEqualToAnchor*(a: NSLayoutAnchor, anchor: NSLayoutAnchor): NSLayoutConstraint {.objc: "constraintEqualToAnchor:".}
@@ -84,14 +84,14 @@ proc constraintLessThanOrEqualToConstant*(d: NSLayoutDimension, c: CGFloat): NSL
 proc constraintEqualToAnchor*(d: NSLayoutDimension, anchor: NSLayoutDimension, m: CGFloat): NSLayoutConstraint {.objc: "constraintEqualToAnchor:multiplier:".}
 proc constraintEqualToAnchor*(d: NSLayoutDimension, anchor: NSLayoutDimension, m: CGFloat, c: CGFloat): NSLayoutConstraint {.objc: "constraintEqualToAnchor:multiplier:constant:".}
 
-proc layoutFrame*(g: UILayoutGuide): CGRect {.objc: "layoutFrame".}
-proc leadingAnchor*(g: UILayoutGuide): NSLayoutXAxisAnchor {.objc: "leadingAnchor".}
-proc trailingAnchor*(g: UILayoutGuide): NSLayoutXAxisAnchor {.objc: "trailingAnchor".}
-proc leftAnchor*(g: UILayoutGuide): NSLayoutXAxisAnchor {.objc: "leftAnchor".}
-proc rightAnchor*(g: UILayoutGuide): NSLayoutXAxisAnchor {.objc: "rightAnchor".}
-proc topAnchor*(g: UILayoutGuide): NSLayoutYAxisAnchor {.objc: "topAnchor".}
-proc bottomAnchor*(g: UILayoutGuide): NSLayoutYAxisAnchor {.objc: "bottomAnchor".}
-proc centerXAnchor*(g: UILayoutGuide): NSLayoutXAxisAnchor {.objc: "centerXAnchor".}
-proc centerYAnchor*(g: UILayoutGuide): NSLayoutYAxisAnchor {.objc: "centerYAnchor".}
-proc widthAnchor*(g: UILayoutGuide): NSLayoutDimension {.objc: "widthAnchor".}
-proc heightAnchor*(g: UILayoutGuide): NSLayoutDimension {.objc: "heightAnchor".}
+proc layoutFrame*(g: UILayoutGuide): CGRect {.objc.}
+proc leadingAnchor*(g: UILayoutGuide): NSLayoutXAxisAnchor {.objc.}
+proc trailingAnchor*(g: UILayoutGuide): NSLayoutXAxisAnchor {.objc.}
+proc leftAnchor*(g: UILayoutGuide): NSLayoutXAxisAnchor {.objc.}
+proc rightAnchor*(g: UILayoutGuide): NSLayoutXAxisAnchor {.objc.}
+proc topAnchor*(g: UILayoutGuide): NSLayoutYAxisAnchor {.objc.}
+proc bottomAnchor*(g: UILayoutGuide): NSLayoutYAxisAnchor {.objc.}
+proc centerXAnchor*(g: UILayoutGuide): NSLayoutXAxisAnchor {.objc.}
+proc centerYAnchor*(g: UILayoutGuide): NSLayoutYAxisAnchor {.objc.}
+proc widthAnchor*(g: UILayoutGuide): NSLayoutDimension {.objc.}
+proc heightAnchor*(g: UILayoutGuide): NSLayoutDimension {.objc.}
